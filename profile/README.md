@@ -74,15 +74,15 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 <img src="https://img.shields.io/badge/status-in%20progress-ffd23f?style=flat-square&labelColor=0a1230" alt="In progress"/>
 </td>
 <td align="center" width="33%" valign="top">
-<a href="https://github.com/ChimeraAnt-DEV/GlowberryClient"><img src="https://raw.githubusercontent.com/ChimeraAnt-DEV/Glowberry-Client-LOGO/main/In%20Mod%20Menu%20Icon.png" width="110" alt="GlowberryClient icon"/></a>
-<h3><a href="https://github.com/ChimeraAnt-DEV/GlowberryClient">GlowberryClient</a></h3>
+<a href="https://github.com/ChimeraAnt-DEV/CaramelClient"><img src="https://raw.githubusercontent.com/Lynxifyy/CaramelClient-UI-pack/main/CaramelNormal.jpeg" width="110" alt="GlowberryClient icon"/></a>
+<h3><a href="https://github.com/ChimeraAnt-DEV/CaramelClient">CaramelClient</a></h3>
 <b>One of the lead developers</b><br/>
 <sub>An advanced Android launcher for Minecraft: Bedrock Edition with native mod loading, its own <code>.AntEgg</code> mod packs, a mod menu, voice chat and more.</sub><br/><br/>
 <img src="https://img.shields.io/badge/Android-9.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
 <img src="https://img.shields.io/badge/license-Apache--2.0-2f6ff0?style=flat-square" alt="Apache 2.0"/>
 </td>
 <td align="center" width="33%" valign="top">
-<a href="https://github.com/ChimeraAnt-DEV/BerryForge"><img src="https://raw.githubusercontent.com/ChimeraAnt-DEV/BerryForge-ICON/main/berryforge-icon-512.png" width="110" alt="BerryForge icon"/></a>
+<a href="https://github.com/Lynxifyy/BerryForge"><img src="https://raw.githubusercontent.com/ChimeraAnt-DEV/BerryForge-ICON/main/berryforge-icon-512.png" width="110" alt="BerryForge icon"/></a>
 <h3><a href="https://github.com/ChimeraAnt-DEV/BerryForge">BerryForge</a></h3>
 <b>Official creator</b><br/>
 <sub>An Android IDE made for GitHub users. It builds, reviews and ships, right on the device, with an embedded MCP server and an AI code review flow.</sub><br/><br/>
@@ -119,8 +119,8 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 | Slot | Item | Used for | Enchantment |
 |:----:|:-----|:---------|:------------|
 | ⚔️ | C++ | BerryAPI, the native injected library | Sharpness |
-| ⛏️ | Kotlin / Java | GlowberryClient and BerryForge | Efficiency |
-| 🧪 | Lua | `.AntEgg` script mods | Fire Aspect |
+| ⛏️ | Kotlin / Java | CaramelClient and BerryForge | Efficiency |
+| 🧪 | Lua | `.Universe and .Singularity` script mods | Fire Aspect |
 | 📜 | Script APIs | Capability-gated script hosts | Mending |
 | 🐍 | Python | Currently learning | Unbreaking (in progress) |
 
@@ -180,7 +180,7 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 
 <div align="center">
 
-Discord is the best way to reach me. Come talk code, scripting APIs, or Blueberry client collabs.
+Discord or Twitter is the best way to reach me. Come talk code, scripting APIs, or Blueberry client collabs.
 
 <a href="https://discord.com/users/1002131928775925840"><img src="https://img.shields.io/badge/Discord-echofrostt-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: echofrostt"/></a>
 
