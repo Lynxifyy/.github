@@ -74,7 +74,7 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 <img src="https://img.shields.io/badge/status-in%20progress-ffd23f?style=flat-square&labelColor=0a1230" alt="In progress"/>
 </td>
 <td align="center" width="33%" valign="top">
-<a href="https://github.com/ChimeraAnt-DEV/GlowberryClient"><img src="https://raw.githubusercontent.com/ChimeraAnt-DEV/Glowberry-Client-LOGO/main/In%20Mod%20Menu%20Icon.png" width="110" alt="GlowberryClient icon"/></a>
+<a href="https://github.com/ChimeraAnt-DEV/CaramelClient"><img src="https://raw.githubusercontent.com/ChimeraAnt-DEV/Glowberry-Client-LOGO/main/In%20Mod%20Menu%20Icon.png" width="110" alt="GlowberryClient icon"/></a>
 <h3><a href="https://github.com/ChimeraAnt-DEV/GlowberryClient">GlowberryClient</a></h3>
 <b>One of the lead developers</b><br/>
 <sub>An advanced Android launcher for Minecraft: Bedrock Edition with native mod loading, its own <code>.AntEgg</code> mod packs, a mod menu, voice chat and more.</sub><br/><br/>
