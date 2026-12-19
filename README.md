@@ -1,10 +1,10 @@
 # .github <div align="center">
 
-<img src="assets/Almighty Push 60fps.mp4" alt="Almighty Push 60fps animation" width="100%"/>
+<img src="assets/Almighty Push 60fps.mp4" alt="Almighty Push 60fps" width="100%"/>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=38E8FF&center=true&vCenter=true&width=780&height=40&lines=%3E+hi%2C+i'm+lynx;%3E+creator+of+BerryAPI;%3E+lead+dev+on+GlowberryClient;%3E+haters+keep+missing+%F0%9F%98%8E)](https://github.com/Lynxifyy)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=38E8FF&center=true&vCenter=true&width=780&height=40&lines=%3E+hi%2C+i'm+lynx;%3E+creator+of+BerryAPI;%3E+lead+dev+on+CaramelClient;%3E+haters+keep+missing+%F0%9F%98%8E)](https://github.com/Lynxifyy)
 
 <a href="#-whois-lynx"><img src="https://img.shields.io/badge/ABOUT-38e8ff?style=for-the-badge&labelColor=0a1230" alt="About"/></a>
 <a href="#-quest-log"><img src="https://img.shields.io/badge/QUESTS-ffd23f?style=for-the-badge&labelColor=0a1230" alt="Quests"/></a>
