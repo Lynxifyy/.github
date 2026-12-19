@@ -1,10 +1,10 @@
 # .github <div align="center">
 
-<img src="assets/animation.svg" alt="Almighty Push 60fps animation" width="100%"/>
+<img src="assets/Almighty Push 60fps.mp4" alt="Almighty Push 60fps animation" width="100%"/>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=38E8FF&center=true&vCenter=true&width=780&height=40&lines=%3E+hi%2C+i'm+lynx;%3E+creator+of+BerryAPI;%3E+lead+dev+on+GlowberryClient;%3E+haters+keep+missing+%F0%9F%98%8E)](https://github.com/Lynxifyy)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=38E8FF&center=true&vCenter=true&width=780&height=40&lines=%3E+hi%2C+i'm+lynx;%3E+creator+of+BerryAPI;%3E+lead+dev+on+CaramelClient;%3E+haters+keep+missing+%F0%9F%98%8E)](https://github.com/Lynxifyy)
 
 <a href="#-whois-lynx"><img src="https://img.shields.io/badge/ABOUT-38e8ff?style=for-the-badge&labelColor=0a1230" alt="About"/></a>
 <a href="#-quest-log"><img src="https://img.shields.io/badge/QUESTS-ffd23f?style=for-the-badge&labelColor=0a1230" alt="Quests"/></a>
@@ -43,7 +43,7 @@ main_hand:     Diamond axe (Sharpness V)
 spawn_point:   The Terminal
 home_biome:    Open Source
 current_quest: BerryAPI
-rival:         haters (win rate against them: 100%)
+rival:         RadiantByte
 weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 ```
 
@@ -52,9 +52,9 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 </table>
 
 - 🔭 **Currently working on:** [BerryAPI](https://github.com/Lynxifyy/BerryAPI)
-- 🌱 **Currently learning:** Python
+- 🌱 **Currently learning:** Rust
 - 🤝 **Looking to collaborate with:** Blueberry client devs
-- 💬 **Ask me about:** coding
+- 💬 **Ask me about:** Reverse engineering and Rebuilding famous products in rust! 
 - ⚡ **Fun fact:** I never knew I was this good at making script APIs
 
 ---
@@ -93,8 +93,8 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 </table>
 
 <a href="https://github.com/Lynxifyy/BerryAPI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Lynxifyy&repo=BerryAPI&theme=tokyonight&hide_border=true&bg_color=0a1230&title_color=38e8ff&icon_color=34d9c5&text_color=9fd2ff" alt="BerryAPI repo card"/></a>
-<a href="https://github.com/ChimeraAnt-DEV/GlowberryClient"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ChimeraAnt-DEV&repo=GlowberryClient&theme=tokyonight&hide_border=true&bg_color=0a1230&title_color=38e8ff&icon_color=34d9c5&text_color=9fd2ff" alt="GlowberryClient repo card"/></a>
-<a href="https://github.com/ChimeraAnt-DEV/BerryForge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ChimeraAnt-DEV&repo=BerryForge&theme=tokyonight&hide_border=true&bg_color=0a1230&title_color=38e8ff&icon_color=34d9c5&text_color=9fd2ff" alt="BerryForge repo card"/></a>
+<a href="https://github.com/ChimeraAnt-DEV/CaramelClient"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ChimeraAnt-DEV&repo=CaramelClient&theme=tokyonight&hide_border=true&bg_color=0a1230&title_color=38e8ff&icon_color=34d9c5&text_color=9fd2ff" alt="CaramelClient repo card"/></a>
+<a href="https://github.com/Lynxifyy/BerryForge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ChimeraAnt-DEV&repo=BerryForge&theme=tokyonight&hide_border=true&bg_color=0a1230&title_color=38e8ff&icon_color=34d9c5&text_color=9fd2ff" alt="BerryForge repo card"/></a>
 
 </div>
 
@@ -145,8 +145,7 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lynxifyy/Lynxifyy/output/github-snake-dark.svg"/>
+<picture>not <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lynxifyy/Lynxifyy/output/github-snake-dark.svg"/>
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Lynxifyy/Lynxifyy/output/github-snake.svg"/>
 </picture>
 
@@ -187,12 +186,11 @@ Discord or Twitter is the best way to reach me. Come talk code, scripting APIs, 
 <br/>
 
 ```
-> /say Thanks for stopping by!
-<lynx> Build something awesome. See you in the next chunk.
+>don't let anyone tell you what's possible and what's not
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1230,50:2f6ff0,100:38e8ff&height=110&section=footer" width="100%" alt="footer wave"/>
 
-<sub>⛏️ Built with diamonds, caffeine, and zero tolerance for haters ⚔️</sub>
+<sub>⛏️ Built with confidence,all nighters, and zero tolerance for the hypocrites</sub>
 
 </div>
