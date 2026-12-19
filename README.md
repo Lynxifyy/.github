@@ -1,6 +1,6 @@
 # .github <div align="center">
 
-<img src="assets/animation.svg" alt="lynx vs haters: lynx swings a diamond axe, haters misses every hit with a diamond sword" width="100%"/>
+<img src="assets/animation.svg" alt="Almighty Push 60fps animation" width="100%"/>
 
 <br/>
 
