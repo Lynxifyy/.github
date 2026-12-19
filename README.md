@@ -1,6 +1,6 @@
 # .github <div align="center">
 
-<img src="assets/animation.svg" alt="Almighty Push 60fps animation" width="100%"/>
+<img src="assets/Almighty Push 60fps.mp4" alt="Almighty Push 60fps animation" width="100%"/>
 
 <br/>
 
