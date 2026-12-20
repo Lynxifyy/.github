@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=38E8FF&center=true&vCenter=true&width=780&height=40&lines=%3E+hi%2C+i'm+lynx;%3E+creator+of+BerryAPI;%3E+lead+dev+on+CaramelClient;%3E+haters+keep+missing+%F0%9F%98%8E)](https://github.com/Lynxifyy)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=38E8FF&center=true&vCenter=true&width=780&height=40&lines=%3E+hai%2C+i'm+lynx :3 ;%3E+creator+of+BerryAPI;%3E+lead+dev+on+CaramelClient;%3E+haters+gon+hate+%F0%9F%98%8E)](https://github.com/Lynxifyy)
 
 <a href="#-whois-lynx"><img src="https://img.shields.io/badge/ABOUT-38e8ff?style=for-the-badge&labelColor=0a1230" alt="About"/></a>
 <a href="#-quest-log"><img src="https://img.shields.io/badge/QUESTS-ffd23f?style=for-the-badge&labelColor=0a1230" alt="Quests"/></a>
@@ -21,7 +21,7 @@
 
 ---
 
-## 📜 `/whois lynx`
+## 📜 `/who is Lynx`
 
 <table>
 <tr>
@@ -37,13 +37,13 @@
 
 ```yaml
 player:        lynx
-class:         Script API Smith
-armor:         Full diamond (Protection IV, Mending)
-main_hand:     Diamond axe (Sharpness V)
-spawn_point:   The Terminal
-home_biome:    Open Source
-current_quest: BerryAPI
-rival:         haters (win rate against them: 100%)
+class:         Professional AI orchestrator
+armor:         Nokia😈
+main_hand:     SM-J337T 2018 Phone
+spawn_point:   Fedora XFCE
+home_biome:    Open Source projects
+current_quest: Remaking Godot Engine 4.8 in rust.
+rival:         I have no enemies
 weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 ```
 
@@ -52,10 +52,10 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 </table>
 
 - 🔭 **Currently working on:** [BerryAPI](https://github.com/Lynxifyy/BerryAPI)
-- 🌱 **Currently learning:** Python
+- 🌱 **Currently learning:** Rust
 - 🤝 **Looking to collaborate with:** Blueberry client devs
-- 💬 **Ask me about:** coding
-- ⚡ **Fun fact:** I never knew I was this good at making script APIs
+- 💬 **Ask me about:** Reverse Engineering
+- ⚡ **Fun fact:** I never knew I could go this far.
 
 ---
 
@@ -75,7 +75,7 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 </td>
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/ChimeraAnt-DEV/CaramelClient"><img src="https://raw.githubusercontent.com/ChimeraAnt-DEV/Glowberry-Client-LOGO/main/In%20Mod%20Menu%20Icon.png" width="110" alt="GlowberryClient icon"/></a>
-<h3><a href="https://github.com/ChimeraAnt-DEV/GlowberryClient">GlowberryClient</a></h3>
+<h3><a href="https://github.com/ChimeraAnt-DEV/CaramelClient">GlowberryClient</a></h3>
 <b>One of the lead developers</b><br/>
 <sub>An advanced Android launcher for Minecraft: Bedrock Edition with native mod loading, its own <code>.AntEgg</code> mod packs, a mod menu, voice chat and more.</sub><br/><br/>
 <img src="https://img.shields.io/badge/Android-9.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
@@ -93,8 +93,8 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 </table>
 
 <a href="https://github.com/Lynxifyy/BerryAPI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Lynxifyy&repo=BerryAPI&theme=tokyonight&hide_border=true&bg_color=0a1230&title_color=38e8ff&icon_color=34d9c5&text_color=9fd2ff" alt="BerryAPI repo card"/></a>
-<a href="https://github.com/ChimeraAnt-DEV/GlowberryClient"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ChimeraAnt-DEV&repo=GlowberryClient&theme=tokyonight&hide_border=true&bg_color=0a1230&title_color=38e8ff&icon_color=34d9c5&text_color=9fd2ff" alt="GlowberryClient repo card"/></a>
-<a href="https://github.com/ChimeraAnt-DEV/BerryForge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ChimeraAnt-DEV&repo=BerryForge&theme=tokyonight&hide_border=true&bg_color=0a1230&title_color=38e8ff&icon_color=34d9c5&text_color=9fd2ff" alt="BerryForge repo card"/></a>
+<a href="https://github.com/ChimeraAnt-DEV/CaramelClient"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ChimeraAnt-DEV&repo=CaramelClient&theme=tokyonight&hide_border=true&bg_color=0a1230&title_color=38e8ff&icon_color=34d9c5&text_color=9fd2ff" alt="CaramelClient repo card"/></a>
+<a href="https://github.com/Lynxifyy/BerryForge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Lynxifyy&repo=BerryForge&theme=tokyonight&hide_border=true&bg_color=0a1230&title_color=38e8ff&icon_color=34d9c5&text_color=9fd2ff" alt="BerryForge repo card"/></a>
 
 </div>
 
@@ -119,8 +119,8 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 | Slot | Item | Used for | Enchantment |
 |:----:|:-----|:---------|:------------|
 | ⚔️ | C++ | BerryAPI, the native injected library | Sharpness |
-| ⛏️ | Kotlin / Java | GlowberryClient and BerryForge | Efficiency |
-| 🧪 | Lua | `.AntEgg` script mods | Fire Aspect |
+| ⛏️ | Kotlin / Java | CaramelClient and BerryForge | Efficiency |
+| 🧪 | Lua | `.Universe and .Singularity` script mods | Fire Aspect |
 | 📜 | Script APIs | Capability-gated script hosts | Mending |
 | 🐍 | Python | Currently learning | Unbreaking (in progress) |
 
@@ -180,19 +180,18 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 
 <div align="center">
 
-Discord is the best way to reach me. Come talk code, scripting APIs, or Blueberry client collabs.
+Discord and Twitter is the best way to reach me. Come talk code, scripting APIs, or Blueberry client collabs.
 
 <a href="https://discord.com/users/1002131928775925840"><img src="https://img.shields.io/badge/Discord-echofrostt-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: echofrostt"/></a>
 
 <br/>
 
 ```
-> /say Thanks for stopping by!
-<lynx> Build something awesome. See you in the next chunk.
+> Nothing is impossible, you're mind is you're biggest enemy.
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1230,50:2f6ff0,100:38e8ff&height=110&section=footer" width="100%" alt="footer wave"/>
 
-<sub>⛏️ Built with diamonds, caffeine, and zero tolerance for haters ⚔️</sub>
+<sub>🔥 Built with Passion, Skill, with no tolerance for doubt. </sub>
 
 </div>
