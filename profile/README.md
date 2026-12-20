@@ -43,7 +43,6 @@ main_hand:     SM-J337T 2018 phone
 spawn_point:   Fedora XFCE
 home_biome:    Open source
 current_quest: Godot engine 4.8 remake in rust.
-rival:         [I have no enemies](https://m.youtube.com/shorts/HE9ZAozGLdc)
 weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 ```
 
@@ -60,7 +59,10 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 - 💬 **Ask me about:** Reverse engineering and Rebuilding famous products in rust! 
 - ⚡ **Fun fact:** I never knew I could go so far.
 
+                          
 ---
+
+[I have no enemies...](https://m.youtube.com/shorts/HE9ZAozGLdc)
 
 ## 🗺️ Quest Log
 
