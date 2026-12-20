@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=38E8FF&center=true&vCenter=true&width=780&height=40&lines=%3E+hi%2C+i'm+lynx+:>;%3E+creator+of+BerryAPI;%3E+lead+developer+of+CaramelClient+you+should+really+star+my+projects;%3E+haters+gon+hate+%F0%9F%98%8E)](https://github.com/Lynxifyy)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=38E8FF&center=true&vCenter=true&width=780&height=40&lines=%3E+hi%2C+i'm+lynx+:>;%3E+creator+of+BerryAPI;%3E+lead+developer+of+CaramelClient;%3E+im+a+professional+AI+orchestrator;%3E+haters+gon+hate+%F0%9F%98%8E)](https://github.com/Lynxifyy)
 
 <a href="#-who is lynx"><img src="https://img.shields.io/badge/ABOUT-38e8ff?style=for-the-badge&labelColor=0a1230" alt="About"/></a>
 <a href="#-quest-log"><img src="https://img.shields.io/badge/QUESTS-ffd23f?style=for-the-badge&labelColor=0a1230" alt="Quests"/></a>
