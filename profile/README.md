@@ -46,7 +46,8 @@ current_quest: Godot engine 4.8 remake in rust.
 rival:         RadiantByte
 weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 ```
-description:[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=CA0B25&center=true&vCenter=true&width=780&height=40&lines=%3E+YOU+SHALL+RESPECT+ME!)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=CA0B25&center=true&vCenter=true&width=780&height=40&lines=%3E+YOU+SHALL+RESPECT+ME!)
 
 
 </td>
