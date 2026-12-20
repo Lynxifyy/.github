@@ -4,9 +4,9 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=38E8FF&center=true&vCenter=true&width=780&height=40&lines=%3E+hi%2C+i'm+lynx+:>;%3E+creator+of+BerryAPI;%3E+lead+developer+of+CaramelClient+you+should+really+star+my+repositorys👀;%3E+haters+gon+hate+%F0%9F%98%8E)](https://github.com/Lynxifyy)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3200&pause=900&color=38E8FF&center=true&vCenter=true&width=780&height=40&lines=%3E+hi%2C+i'm+lynx+:>;%3E+creator+of+BerryAPI;%3E+lead+developer+of+CaramelClient+you+should+really+star+my+projects;%3E+haters+gon+hate+%F0%9F%98%8E)](https://github.com/Lynxifyy)
 
-<a href="#-whois-lynx"><img src="https://img.shields.io/badge/ABOUT-38e8ff?style=for-the-badge&labelColor=0a1230" alt="About"/></a>
+<a href="#-who is lynx"><img src="https://img.shields.io/badge/ABOUT-38e8ff?style=for-the-badge&labelColor=0a1230" alt="About"/></a>
 <a href="#-quest-log"><img src="https://img.shields.io/badge/QUESTS-ffd23f?style=for-the-badge&labelColor=0a1230" alt="Quests"/></a>
 <a href="#-inventory"><img src="https://img.shields.io/badge/INVENTORY-34d9c5?style=for-the-badge&labelColor=0a1230" alt="Inventory"/></a>
 <a href="#-stats"><img src="https://img.shields.io/badge/STATS-ff4d4d?style=for-the-badge&labelColor=0a1230" alt="Stats"/></a>
@@ -52,10 +52,10 @@ weakness:      Creepers, a.k.a. production bugs at 5pm on Friday
 </table>
 
 - 🔭 **Currently working on:** [BerryAPI](https://github.com/Lynxifyy/BerryAPI)
-- 🌱 **Currently learning:** Rust
+- 🌱 **Currently learning:** [Rust](https://github.com/rust-lang/rust)
 - 🤝 **Looking to collaborate with:** Blueberry client devs
 - 💬 **Ask me about:** Reverse engineering and Rebuilding famous products in rust! 
-- ⚡ **Fun fact:** I never knew I was this good at making script APIs
+- ⚡ **Fun fact:** I never knew I could go so far.
 
 ---
 
