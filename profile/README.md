@@ -1,6 +1,6 @@
 # .github <div align="center">
 
-<img src="assets/Almighty Push 60fps.mp4" alt="Almighty Push 60fps animation" width="100%"/>
+<video width="100%" controls autoplay loop muted playsinline><source src="https://raw.githubusercontent.com/Lynxifyy/.github/main/assets/Almighty%20Push%2060fps.mp4" type="video/mp4"></video>
 
 <br/>
 
